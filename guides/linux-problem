@@ -1,5 +1,13 @@
 # A list contains problems of linux I encountered
 
+Modding games using bepinex:
+	Search the bepinex that has been modified for that game and copy-paste to the local folder of the game
+	Open the game property and type the command, e.g in Grime: WINEDLLOVERRIDES="winhttp.dll=n,b" %command%
+Applying mod for steam game in the same prefixes
+	Normally running different apps would mean running in different prefixes, leading to undetection among apps and games
+	protontricks -l # to find the game ID
+	protontricks-launch --appid APPID "/path/to/mod.exe" # run the mod app for the game
+
 Keyboard Input is not loaded even if it shows in the input methods
 	Navigate to Settings/Keyboard/Virtual Keyboard/Fcitx5 (high chance it somehow turned back to None when updating)
 	Check config: ~/.config/fcitx5/profile if it lists all inputs
